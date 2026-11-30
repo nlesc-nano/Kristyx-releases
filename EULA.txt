@@ -1,0 +1,36 @@
+KRISTYX - END-USER LICENSE AGREEMENT
+
+Please read this agreement before installing. By selecting "I accept" and installing or using Kristyx (the "Software"), you agree to these terms. If you do not agree, do not install or use the Software.
+
+1. Kristyx
+The Kristyx program itself is licensed to you under the Apache License, Version 2.0 (LICENSE.txt in the installation folder). Under that license you may use, copy, modify and distribute it, also commercially, as long as you keep its copyright and license notices.
+
+2. Third-party components
+The Software includes components made by others, listed in THIRD-PARTY-NOTICES.txt. Each one is licensed to you under its own license, found in the "licenses" folder and in python\LICENSE.txt, in addition to this agreement:
+- Tachyon ray tracer (BSD 3-Clause License)
+- Python (PSF License Agreement)
+- Intel OSPRay, Embree, Open VKL, Open Image Denoise, oneTBB and rkcommon, built from their source code (Apache License 2.0)
+- Khronos ANARI-SDK (Apache License 2.0)
+- NVIDIA VisRTX (BSD 3-Clause License), with fmt (MIT), GLM (MIT), NanoVDB (Apache License 2.0) and stb_image (public domain)
+- Microsoft Visual C++ runtime libraries
+
+3. NVIDIA components
+The OptiX GPU programs contained in Kristyx.exe and in the VisRTX library (anari\anari_library_visrtx.dll), and the NVIDIA CUDA runtime contained in that library, are NVIDIA proprietary software distributed under licenses from NVIDIA Corporation (the "NVIDIA Components"). For the NVIDIA Components:
+(a) You may use them only as part of the Software, and only with NVIDIA GPUs that NVIDIA supports for them.
+(b) You may not reverse engineer, decompile or disassemble them, or attempt to derive their source code, except to the extent that applicable law expressly permits this despite this limitation.
+(c) You may not separate them from the Software, distribute them separately, or sell, rent, lease or sublicense them, and you may not make them or their functionality available to third parties as a hosted service, service bureau or application service provider.
+(d) NVIDIA and its licensors keep all right, title and interest in them, including all intellectual property rights. You may not remove or alter any copyright or other notices.
+(e) They are provided "AS IS", without any warranty from NVIDIA, and NVIDIA is not liable to you for any damages arising from their use.
+(f) If you give the Software to others, you must bind them to terms consistent with this section.
+
+4. No warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. The Software is not designed or intended for use in safety-critical applications.
+
+5. Limitation of liability
+IN NO EVENT SHALL THE AUTHORS, COPYRIGHT HOLDERS OR THEIR LICENSORS (INCLUDING NVIDIA AND INTEL) BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+6. Export
+You agree to comply with all export and import laws and regulations that apply to the Software when you use or transfer it.
+
+7. Termination
+This agreement ends automatically if you do not comply with it. You must then stop using the Software and delete all copies. Sections 3(b) to 3(e), 4 and 5 continue to apply after it ends.

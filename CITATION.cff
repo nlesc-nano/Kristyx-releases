@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use Kristyx in your work, please cite it as below."
+type: software
+title: "Kristyx"
+abstract: "A viewer and builder for molecules, materials, nanocrystals and quantum-chemistry results."
+authors:
+  - given-names: "Abdessamad"
+    family-names: "El Adel"
+    affiliation: "BCMaterials - Basque Center for Materials, Applications and Nanostructures"
+    orcid: "https://orcid.org/0009-0000-4880-8293"
+version: "1.6.0"
+date-released: "2026-11-24"
+url: "https://github.com/nlesc-nano/Kristyx-releases"
+repository-artifact: "https://github.com/nlesc-nano/Kristyx-releases/releases"
+license: Apache-2.0
+keywords:
+  - molecular visualization
+  - nanocrystals
+  - materials
+  - quantum chemistry
+  - charge flow
+  - Bader charges
+references:
+  - type: article
+    title: "Interfacial Reconstructions and Engineering in III-V@II-VI Core-Shell Quantum Dots"
+    authors:
+      - family-names: "Llusar"
+        given-names: "Jordi"
+      - family-names: "El Adel"
+        given-names: "Abdessamad"
+      - family-names: "De Trizio"
+        given-names: "Luca"
+      - family-names: "Manna"
+        given-names: "Liberato"
+      - family-names: "Hens"
+        given-names: "Zeger"
+      - family-names: "Infante"
+        given-names: "Ivan"
+    journal: "ACS Energy Letters"
+    year: 2026
+    volume: 11
+    start: 3945
+    end: 3952
+    doi: "10.1021/acsenergylett.6c00422"
+    notes: "The charge-flow analysis of Analysis > Charge flow (Supporting Information, section S2)."
+  - type: software
+    title: "charge_flow"
+    authors:
+      - family-names: "Llusar"
+        given-names: "Jordi"
+    repository-code: "https://github.com/nlesc-nano/charge_flow"
+    license: MIT
+    notes: "The first, Python implementation of the charge flow."
+  - type: software
+    title: "QD Builder (nc-builder)"
+    authors:
+      - name: "Ivan Infante's group, BCMaterials"
+    repository-code: "https://github.com/nlesc-nano/QD_Builder"
+    license: MIT
+    notes: "The quantum-dot builder that the Build tab runs."

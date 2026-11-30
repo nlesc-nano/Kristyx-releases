@@ -1,0 +1,124 @@
+Kristyx - third-party components
+==============================================
+
+Kristyx itself is distributed under the Apache License, Version 2.0 (LICENSE.txt), with the attribution in NOTICE.txt.
+It includes or ships with the following third-party software. Their license texts
+are installed in the "licenses" folder (and python\LICENSE.txt). On macOS they are in
+Kristyx.app/Contents/Resources/licenses and beside the app on the disk image.
+
+Tachyon ray tracer 0.99.5 (compiled into Kristyx.exe)
+  Copyright (c) 1994-2021 John E. Stone. BSD 3-Clause License.
+  licenses\Tachyon-COPYRIGHT.txt
+
+nc-builder (QD_Builder) 0.1.0 library presets (built-in materials of the Build tab)
+  Its library presets and their crystal structures (CIF) are compiled into Kristyx.exe.
+  Copyright (c) 2025 Ivan Infante. MIT License:
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in
+    all copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+    THE SOFTWARE.
+
+Python 3.13 embeddable runtime (python folder)
+  Copyright (c) 2001 Python Software Foundation. PSF License Agreement.
+  Includes OpenSSL, libffi, SQLite, bzip2, xz, zlib and expat (see python\LICENSE.txt).
+  python\LICENSE.txt
+
+Qt 6 (Qt6Core, Qt6Gui, Qt6Widgets, Qt6OpenGL, Qt6OpenGLWidgets, Qt6Svg, Qt6Multimedia,
+Qt6Network and their plugins: the Qt libraries next to Kristyx.exe, or Contents/Frameworks
+and Contents/PlugIns of Kristyx.app)
+  Copyright (C) The Qt Company Ltd. and other contributors. Used under the GNU Lesser General
+  Public License version 3 (licenses\LGPL-3.0.txt, which adds to licenses\GPL-3.0.txt).
+  Kristyx uses the Qt libraries as shared libraries, which can be replaced by other builds
+  of the same Qt version. The source code of Qt is available from
+  https://download.qt.io/official_releases/qt/ (or ask the Kristyx maintainers for a copy).
+
+FFmpeg (avcodec, avformat, avutil, swresample and swscale libraries, used by Qt Multimedia
+to write MP4 movies)
+  Copyright (c) the FFmpeg developers. GNU Lesser General Public License version 2.1 or
+  later (licenses\LGPL-2.1.txt), as built and shipped with Qt Multimedia. Source code:
+  https://ffmpeg.org/download.html and https://download.qt.io/official_releases/qt/.
+
+Intel(R) OSPRay 3.2 with Intel Embree 4, Intel Open VKL 2, Intel Open Image Denoise 2, oneTBB
+and rkcommon (the ospray folder on Windows, built from source; Contents/Frameworks of Kristyx.app,
+from Intel's macOS packages for Apple Silicon and Intel, joined; usr/lib of the AppImage, from
+Intel's Linux package, with Intel's SYCL runtime libsycl)
+  Copyright Intel Corporation and others. Apache License 2.0 (licenses\OSPRay-LICENSE.txt).
+  Notices of the components and of the code they include are in
+  licenses\OSPRay-third-party-programs*.txt. No Intel binary-only components are included.
+  On macOS, Metal RT also uses this Open Image Denoise for its denoiser.
+
+QD Builder, the nanocrystal builder of the Build tab (the qdbuilder folder; Contents/Resources/
+qdbuilder of Kristyx.app, for Apple Silicon): nc-builder by Ivan Infante (github.com/nlesc-nano/QD_Builder) with its
+C++ kernels (nanocrystal-builder-native, release native-v0.1.0)
+  MIT License (licenses\QD_Builder-LICENSE.txt). Kristyx's Python runs it as a separate program.
+  With the Python packages it imports, unchanged, each with its license in its .dist-info folder
+  under qdbuilder\site-packages: NumPy and SciPy (BSD-3-Clause; their wheels include OpenBLAS,
+  BSD-3-Clause, and the GCC runtime libraries, GPL-3.0 with the runtime library exception),
+  pymatgen (MIT), spglib (BSD-3-Clause), RDKit (BSD-3-Clause), ASE (LGPL-2.1-or-later; its Python
+  source is included as distributed), networkx (BSD-3-Clause), SymPy (BSD-3-Clause), mpmath
+  (BSD-3-Clause), monty (MIT), ruamel.yaml (MIT), orjson (Apache-2.0 or MIT), tabulate (MIT) and
+  PyYAML (MIT).
+
+mace-mps-kernels 0.1.0, fused Metal kernels for MACE on Apple GPUs (calc\mace_mps_kernels;
+Contents/Resources/calc/mace_mps_kernels of Kristyx.app), with Kristyx's changes listed in its __init__.py
+  Copyright (c) 2026 Yike Ye (github.com/Yike-Ye/mace-mps-kernels). MIT License
+  (calc\mace_mps_kernels\LICENSE). Run by the MACE helper in the user's own Python environment.
+
+Linux only (the AppImage; its licenses are in usr/share/kristyx/licenses, and Python's in
+usr/share/kristyx/python/lib/python3.13/LICENSE.txt):
+
+ICU 73 (libicuuc, libicui18n and libicudata in usr/lib, as shipped with Qt's Linux libraries)
+  Copyright Unicode, Inc. and others. Unicode License (licenses/ICU-LICENSE.txt).
+
+System libraries of the Linux distribution the AppImage is built on (Ubuntu 22.04), in usr/lib
+  licenses/system/SOURCES.txt lists each library with its package and the source package and version,
+  and each package's copyright file, with its license, is beside it (licenses/system/<package>.copyright).
+  Under the GNU Lesser General Public License version 2.1 or later (licenses/LGPL-2.1.txt), used as
+  shared libraries that can be replaced: GLib (libglib-2.0, libgthread-2.0), the PulseAudio client
+  libraries (libpulse, libpulsecommon), libsndfile, libgcrypt, libsystemd, libapparmor, libasyncns and
+  keyutils (libkeyutils, LGPL 2.0 or later).
+  Under BSD, MIT and similar permissive licenses: the X11 and XCB libraries (libXau, libXdmcp, libXext,
+  libXrandr, libXrender, libxcb-*), xkbcommon, D-Bus (libdbus-1, Academic Free License 2.1), FLAC, Ogg,
+  Vorbis, Opus, Brotli, libbsd, libmd, bzip2, LZ4, XZ (liblzma), Zstandard, PCRE, libpng, libcap and
+  MIT Kerberos (libkrb5, libk5crypto, libkrb5support, libgssapi_krb5).
+  Their source code: the source packages named in SOURCES.txt, from the distribution (apt-get source,
+  or https://launchpad.net/ubuntu/+source/<source package>), or ask the Kristyx maintainers for a copy.
+
+Windows only:
+
+NVIDIA VisRTX 26.09 (anari\anari_library_visrtx.dll)
+  Copyright (c) 2019-2026 NVIDIA CORPORATION & AFFILIATES. BSD 3-Clause License.
+  Includes fmt (MIT, licenses\VisRTX-fmt-LICENSE.txt), GLM (MIT), NanoVDB (Apache-2.0),
+  stb_image (public domain) and NVIDIA OptiX headers (see below).
+  licenses\VisRTX-LICENSE.txt
+
+Khronos ANARI-SDK 0.16.0 (anari\anari.dll)
+  Copyright The Khronos Group Inc. Apache License 2.0.
+  licenses\ANARI-SDK-LICENSE.txt
+
+NVIDIA OptiX 9.1 SDK headers
+  The OptiX GPU programs compiled into Kristyx.exe (and VisRTX) are built with the OptiX
+  SDK headers under the NVIDIA DesignWorks SDK license (with distribution rights). The OptiX
+  runtime itself is part of the NVIDIA display driver and is not distributed with Kristyx.
+
+Microsoft Visual C++ runtime (msvcp140.dll, vcruntime140*.dll in the python, ospray and anari
+folders)
+  Redistributed under the Microsoft Visual Studio redistributable terms.
+
+Optional, not included: POV-Ray 3.7 (AGPL-3.0) is used only if it is installed
+separately; Kristyx then runs it as an external program (pvengine64.exe on Windows, povray
+from Homebrew on macOS).
